@@ -4,7 +4,7 @@
 CEXTS:=c
 ASMEXTS:=s S
 CXXEXTS:=cpp c++ cc
-
+SHELL := /usr/bin/dash
 # probably shouldn't modify these, but you may need them below
 ROOT=.
 FWDIR:=$(ROOT)/firmware
